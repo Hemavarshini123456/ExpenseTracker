@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hema’s Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Sidebar (no new colors added) -->
+    <div class="sidebar">
+      <h2>💰 Expense Tracker</h2>
+      <button id="addExpenseTab">➕ Add Expense</button>
+      <button id="viewHistoryTab">📜 View History</button>
+      <button id="logoutBtn">🚪 Logout</button>
+    </div>
+
+    <!-- Main section -->
+    <div class="main-content">
+      <div id="addExpenseSection">
+        <h2>💵 Add Your Expense</h2>
+
+        <label for="salary">Enter Your Monthly Salary:</label>
+        <input type="number" id="salary" placeholder="Enter Salary">
+
+        <label for="month">Enter Month:</label>
+        <input type="text" id="month" placeholder="Eg: October 2025">
+
+        <label for="expenseName">Expense Name:</label>
+        <input type="text" id="expenseName" placeholder="Eg: Food, Bills...">
+
+        <label for="amount">Amount:</label>
+        <input type="number" id="amount" placeholder="Eg: 1000">
+
+        <button id="addExpense">Add Expense</button>
+        <button id="submitExpenses">Submit</button>
+
+        <h3>Expense List</h3>
+        <table id="expenseTable">
+          <thead>
+            <tr>
+              <th>Expense</th>
+              <th>Amount</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+
+        <h3 id="totalDisplay"></h3>
+      </div>
+
+      <!-- View History -->
+      <div id="viewHistorySection" style="display:none;">
+        <h2>📜 Expense History</h2>
+        <table id="historyTable">
+          <thead>
+            <tr>
+              <th>Month</th>
+              <th>Expense</th>
+              <th>Amount</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <!-- Thank you message -->
+      <div id="thankMsg" style="display:none; text-align:center; font-size:35px; font-weight:bold;">
+        🎉 Thank You! You have successfully logged out. 🎉
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
